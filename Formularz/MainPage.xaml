@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Formularz.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="Skontaktuj sie z nami"
+                FontSize="32"
+                HorizontalOptions="Center" />
+            <Entry x:Name="nameEntry"
+                   Placeholder="Imię i nazwisko" />
+            <Entry x:Name="emailEntry"
+                   Placeholder="Adres email" 
+                   Keyboard="Email"/>
+            <Entry x:Name="WiadomoscEntry"
+                   Placeholder="Temat Wiadomosci" />
+            <Editor x:Name="messageEditor"
+                    Placeholder="tresc Wiadomośći"
+                    AutoSize="TextChanges" 
+                    HeightRequest="150"/>
+            <Button 
+                Text="Wyślij"
+                Clicked="OnSendClicked"
+                    />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
